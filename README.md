@@ -440,6 +440,7 @@ Provided data: IPv4 hosts, sub/domains/whois, ports/banners/protocols, technolog
 - [passpie](https://github.com/marcwebbie/passpie) - Multiplatform command-line password manager
 - [Vault](https://www.vaultproject.io/) - An encrypted datastore secure enough to hold environment and application secrets.
 - [LunaSec](https://github.com/lunasec-io/lunasec) - Database for PII with automatic encryption/tokenization, sandboxed components for handling data, and centralized authorization controls.
+- [hoop.dev](https://github.com/hoophq/hoop) - Open-source layer 7 access gateway for engineers and agents to interract with K8s, DBs, and servers. Parses wire protocols in real time to mask sensitive data in responses, block dangerous commands, require approval for risky operations, and record sessions for audit.
 
 ## Fraud prevention
 
